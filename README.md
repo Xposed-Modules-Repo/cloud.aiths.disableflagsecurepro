@@ -6,8 +6,8 @@
 
 Unblock screenshots, screen recording, Recents thumbnails, VirtualDisplay casting, OEM privacy shields, and capture detection callbacks — with a refractive **Liquid Prism** UI, **Prism Shutter Unlock** Adaptive Icons (including Material You monochrome), live `RemotePreferences`, and one-tap JSON diagnostics export.
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-4656C6.svg)](https://github.com/aiThss/disable-flagsecure-pro/blob/main/LICENSE)
-[![Package](https://img.shields.io/badge/Package-cloud.aiths.disableflagsecurepro-2B3675.svg)](https://github.com/aiThss/disable-flagsecure-pro/blob/main/module/AndroidManifest.xml)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-4656C6.svg)](LICENSE)
+[![Package](https://img.shields.io/badge/Package-cloud.aiths.disableflagsecurepro-2B3675.svg)](module/AndroidManifest.xml)
 [![Android](https://img.shields.io/badge/Android-14%20--%2017%20(API%2034--37)-63D67C.svg)](https://developer.android.com/)
 [![libxposed API](https://img.shields.io/badge/libxposed-API%20101%2F102%20%2B%20Legacy%2082-A9BCFF.svg)](https://github.com/libxposed/api)
 [![GitHub Release](https://img.shields.io/github/v/release/aiThss/disable-flagsecure-pro?color=23C492)](https://github.com/aiThss/disable-flagsecure-pro/releases)
@@ -41,7 +41,7 @@ Legacy `FLAG_SECURE` modules (such as DisableFlagSecure v5.0.1) silently break o
 
 ---
 
-## Architecture: Always-On Core + 4 Optional Controls
+## Architecture: Always-On Core + 5 Optional Controls
 
 ### Always-On Core Engine (Automatic)
 Essential bypasses run automatically with zero configuration clutter:
@@ -59,12 +59,13 @@ Essential bypasses run automatically with zero configuration clutter:
 | **02** | **Unblock Recents Thumbnails** | ON | Displays app previews in Recents instead of blacking them out. Disable if you want multitasking cards hidden for shoulder-surfing privacy. |
 | **03** | **Block Capture Callbacks (API 34/35+)** | ON | Suppresses `ScreenCaptureCallback` & `ScreenRecordingCallback` system-wide in `system_server` and `SystemUI`. |
 | **04** | **MediaStore & FileObserver Stealth** | ON | Suppresses screenshot-folder `FileObserver` & live `MediaStore` `ContentObserver` in user-scoped apps (keeps `ContentResolver.query()` intact so normal gallery photo picking works). |
+| **05** | **Disable Safe Volume Warnings** | OFF | Opt-in toggle that suppresses headphone Safe Media Volume dialogs, Android 14–17 CSD hearing-dose popups, ColorOS `SafetyWarningRepository` wake/vibration alerts, and automatic volume lowering on wired & Bluetooth audio (`SoundDoseHelper`, `AudioServiceExtImpl`, `SystemUI`). |
 
 ---
 
 ## Installation & Scope Setup
 
-1. Download **`DisableFlagSecurePro-v1.4.0.apk`** (package `cloud.aiths.disableflagsecurepro`) — and optionally **`FlagSecureTestSuite-v1.4.0.apk`** (`cloud.aiths.flagsecuretest`) — from [**Releases**](https://github.com/aiThss/disable-flagsecure-pro/releases).
+1. Download **`DisableFlagSecurePro-v1.5.0.apk`** (package `cloud.aiths.disableflagsecurepro`) — and optionally **`FlagSecureTestSuite-v1.5.0.apk`** (`cloud.aiths.flagsecuretest`) — from [**Releases**](https://github.com/aiThss/disable-flagsecure-pro/releases).
 2. Install the APK and open **Vector Manager** (or LSPosed Manager).
 3. Disable or uninstall any older conflicting `DisableFlagSecure` module (including pre-1.4.0 `com.oneplus15.flagsecurepro`).
 4. Enable **Disable FlagSecure Pro** and select the recommended **Core System Scope**:
@@ -119,8 +120,4 @@ powershell -ExecutionPolicy Bypass -File scripts\build_all.ps1
 ## Disclaimer & License
 
 Provided strictly for educational, accessibility, UI testing, and personal device ownership purposes.
-Licensed under the [**GNU General Public License v3.0 (GPL-3.0)**](https://github.com/aiThss/disable-flagsecure-pro/blob/main/LICENSE). Copyright © 2026 [**aiThs**](https://github.com/aiThss).
-
-
----
-**Source Code & Bug Tracker:** https://github.com/aiThss/disable-flagsecure-pro
+Licensed under the [**GNU General Public License v3.0 (GPL-3.0)**](LICENSE). Copyright © 2026 [**aiThs**](https://github.com/aiThss).
